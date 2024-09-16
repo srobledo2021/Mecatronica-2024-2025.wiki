@@ -67,5 +67,7 @@ El código ha sido el siguiente:
 Tras experimentar con Inkscape, he intentado hacer el logo de la universidad y este ha sido el resultado.
 Si se abre con un navegador,quedaría de la siguiente manera: 
 
+![image](https://github.com/user-attachments/assets/08da1128-366c-463d-a157-ea73a508afc3)
+
 
 El código se encuentra [aquí](https://github.com/srobledo2021/Mecatronica-2024-2025/blob/main/urjclogoExample.svg)
