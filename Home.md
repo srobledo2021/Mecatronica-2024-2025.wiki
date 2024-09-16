@@ -32,8 +32,8 @@ En la clase de hoy, se ha estudiado cómo son las imágenes SVG y como poder uti
 
 
 ### Resumen de tareas a realizar
-#### Prueba los ejemplos de SVG, con vscode y el navegador
-#### Experimenta con el [Tutorial básico de SVG, del w3school]
+### Prueba los ejemplos de SVG, con vscode y el navegador
+### Experimenta con el [Tutorial básico de SVG, del w3school]
 
 Tras emplear varios ejemplos que contiene la wiki del profesor, la mezcla de figuras, líneas de texto y rectas, ha quedado de la siguiente manera:
 
@@ -61,8 +61,8 @@ El código ha sido el siguiente:
   
 </svg> 
 ```
-#### Instálate Inkscape 1.4-Beta3✅
-#### Experimenta con el Inkscape
-#### Guarda los ejemplos y ejercicios que hagas en tu repositorio personal. Descríbelos en la bitácora (¡Cuantos más commits, mejor!)
+### Instálate Inkscape 1.4-Beta3✅
+### Experimenta con el Inkscape
+### Guarda los ejemplos y ejercicios que hagas en tu repositorio personal. Descríbelos en la bitácora (¡Cuantos más commits, mejor!)
 
 Tras experimentar con Inkscape, he intentado hacer el logo de la universidad y este ha sido el resultado: 
