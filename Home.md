@@ -40,7 +40,7 @@ Tras emplear varios ejemplos que contiene la wiki del profesor, la mezcla de fig
 ![image](https://github.com/user-attachments/assets/d3f31281-2d42-4d31-b713-c0e15f7fce7a)
 
 El código ha sido el siguiente:
-´´´
+```
 
 <!-- Comienzo del documento  -->
  <svg width="350" height="200" xmlns="http://www.w3.org/2000/svg">
@@ -60,7 +60,7 @@ El código ha sido el siguiente:
     <text x="50" y="100" fill="black">¡Probando SVG!</text>
   
 </svg> 
-´´´
+```
 #### Instálate Inkscape 1.4-Beta3✅
 #### Experimenta con el Inkscape
 #### Guarda los ejemplos y ejercicios que hagas en tu repositorio personal. Descríbelos en la bitácora (¡Cuantos más commits, mejor!)
