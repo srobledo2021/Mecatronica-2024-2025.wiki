@@ -24,3 +24,44 @@ A través de esta bitácora, comparto mis proyectos y avances de la asignatura d
 En esta sesión de labortorio, hemos aprendido como facilitar el uso de Git desde Visual Code y hemos aprendido a usar el Markdown, que nos será útil para el desarrollo de esta bitácora. La bitácora se dividirá en apartados formados por dos puntos:
 1. Una breve explicación de lo visto en clase.
 2. Realización de los retos propuestos al final de cada módulo.
+
+
+**16/09/24**
+
+En la clase de hoy, se ha estudiado cómo son las imágenes SVG y como poder utilizar código en XML para generarlas. Además se ha visto la herramienta de Inkscape para poder editarlas a nuestro antojo.
+
+
+### Resumen de tareas a realizar
+#### Prueba los ejemplos de SVG, con vscode y el navegador
+#### Experimenta con el [Tutorial básico de SVG, del w3school]
+
+Tras emplear varios ejemplos que contiene la wiki del profesor, la mezcla de figuras, líneas de texto y rectas, ha quedado de la siguiente manera:
+
+![image](https://github.com/user-attachments/assets/d3f31281-2d42-4d31-b713-c0e15f7fce7a)
+
+El código ha sido el siguiente:
+´´´xml
+
+<!-- Comienzo del documento  -->
+ <svg width="350" height="200" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Dibujar un rectángulo verde, con bordes redondeados -->
+  <!-- Atributos:  -->
+  <!-- * rx="20": Radio de redondeo de las esquinas -->
+  <rect x="10" y="10" width="200" height="100"  rx="20" fill="red" />
+  <rect width="200" height="100" x="100" y="100" fill="green" />
+  <circle cx="50" cy="50" r="45" fill="yellow" />
+  <ellipse rx="10" ry="50" cx="200" cy="100" fill="orange"/>
+  <polygon points="10,10 100,10 50,150" fill="blue" stroke="black" />
+  <line x1="0" y1="0" x2="300" y2="200" stroke="black" />
+  <polyline points="0,0 50,150 100,75 150,50 200,140 250,140" 
+     fill="none" stroke="green"/>
+
+    <text x="50" y="100" fill="black">¡Probando SVG!</text>
+  
+</svg> 
+´´´
+#### Instálate Inkscape 1.4-Beta3✅
+#### Experimenta con el Inkscape
+#### Guarda los ejemplos y ejercicios que hagas en tu repositorio personal. Descríbelos en la bitácora (¡Cuantos más commits, mejor!)
+
