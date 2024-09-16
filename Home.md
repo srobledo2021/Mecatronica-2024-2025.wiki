@@ -4,9 +4,9 @@
 
 ![Logo_URJC svg](https://github.com/user-attachments/assets/91c3b5ec-4e32-4a3b-8845-d0b319ef05c0)
 
-**11/09/24**
+## **11/09/24**
 
-### Reto 1: Tu CV
+#### **Reto 1: Tu CV**
 **Una manera muy buena de comenzar una bitácora de trabajo (pública), es dando información sobre tí (¡Sin poner datos personales!). Una especie de mini-currículum: Formación, Intereses, situación actual, fotos...**
 
 ```
@@ -18,7 +18,7 @@ En mi tiempo libre, disfruto construyendo robots y explorando nuevas tecnología
 A través de esta bitácora, comparto mis proyectos y avances de la asignatura de Mecatrónica.
 ```
 
-### Reto 2: Comienza tu bitácora
+#### **Reto 2: Comienza tu bitácora**
 **Piensa en cómo organizar tu bitácora. Esta es la segunda sesión de Laboratorio, y ya hemos practicado con Github/VisualCode y el Markdown. Te propongo empieces la bitácora describiendo estas cosas que has aprendido, los problemas encontrados, cómo tienes pensado organizarla, etc...**
 
 En esta sesión de labortorio, hemos aprendido como facilitar el uso de Git desde Visual Code y hemos aprendido a usar el Markdown, que nos será útil para el desarrollo de esta bitácora. La bitácora se dividirá en apartados formados por dos puntos:
@@ -26,14 +26,13 @@ En esta sesión de labortorio, hemos aprendido como facilitar el uso de Git desd
 2. Realización de los retos propuestos al final de cada módulo.
 
 
-**16/09/24**
+## **16/09/24**
 
 En la clase de hoy, se ha estudiado cómo son las imágenes SVG y como poder utilizar código en XML para generarlas. Además se ha visto la herramienta de Inkscape para poder editarlas a nuestro antojo.
 
 
-### Resumen de tareas a realizar
-### Prueba los ejemplos de SVG, con vscode y el navegador
-### Experimenta con el [Tutorial básico de SVG, del w3school]
+#### **Prueba los ejemplos de SVG, con vscode y el navegador**
+#### **Experimenta con el [Tutorial básico de SVG, del w3school]**
 
 Tras emplear varios ejemplos que contiene la wiki del profesor, la mezcla de figuras, líneas de texto y rectas, ha quedado de la siguiente manera:
 
@@ -61,9 +60,9 @@ El código ha sido el siguiente:
   
 </svg> 
 ```
-### Instálate Inkscape 1.4-Beta3✅
-### Experimenta con el Inkscape
-### Guarda los ejemplos y ejercicios que hagas en tu repositorio personal. Descríbelos en la bitácora (¡Cuantos más commits, mejor!)
+#### **Instálate Inkscape 1.4-Beta3✅**
+#### **Experimenta con el Inkscape**
+#### **Guarda los ejemplos y ejercicios que hagas en tu repositorio personal. Descríbelos en la bitácora (¡Cuantos más commits, mejor!)**
 
 Tras experimentar con Inkscape, he intentado hacer el logo de la universidad y este ha sido el resultado.
 Si se abre con un navegador,quedaría de la siguiente manera: 
