@@ -40,7 +40,7 @@ Tras emplear varios ejemplos que contiene la wiki del profesor, la mezcla de fig
 ![image](https://github.com/user-attachments/assets/d3f31281-2d42-4d31-b713-c0e15f7fce7a)
 
 El código ha sido el siguiente:
-´´´xml
+´´´
 
 <!-- Comienzo del documento  -->
  <svg width="350" height="200" xmlns="http://www.w3.org/2000/svg">
