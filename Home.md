@@ -73,4 +73,4 @@ En la página web quedaría de la siguiente manera:
 
 ![image](https://github.com/user-attachments/assets/f6806fe5-f868-4289-81ee-1f1b2112a1b5)
 
-El código se encuentra [aquí]()
+El código se encuentra [aquí](https://github.com/srobledo2021/Mecatronica-2024-2025/blob/main/urjclogoExample.svg)
