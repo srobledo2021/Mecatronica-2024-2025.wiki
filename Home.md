@@ -66,3 +66,11 @@ El código ha sido el siguiente:
 ### Guarda los ejemplos y ejercicios que hagas en tu repositorio personal. Descríbelos en la bitácora (¡Cuantos más commits, mejor!)
 
 Tras experimentar con Inkscape, he intentado hacer el logo de la universidad y este ha sido el resultado: 
+
+![image](https://github.com/user-attachments/assets/cd7a0e9c-dce5-4dc3-bc23-20c93aaf2196)
+
+En la página web quedaría de la siguiente manera: 
+
+![image](https://github.com/user-attachments/assets/f6806fe5-f868-4289-81ee-1f1b2112a1b5)
+
+El código se encuentra [aquí]()
