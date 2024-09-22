@@ -87,6 +87,13 @@ En esta fotografía se muestran vario de los retos, sin embargo vamos uno por un
 
 
 #### **Reto 2:Cadena de eslabones rectangulares**
+
+![image](https://github.com/user-attachments/assets/237fdf8e-3d64-4d59-91b9-3a243817349c)
+
+#### **Reto 3: Cadena de eslabones redondeados y sin relleno**
+
+![image](https://github.com/user-attachments/assets/6a450255-28e4-4581-8ba6-bc9a767fff26)
+
 #### **Reto 4: Objetos con círculos y sus variantes**
 #### **Reto 5: Mosaicos de figuras geométricas**
 #### **Reto 6: Dibuja una margarita**
