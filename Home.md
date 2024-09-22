@@ -131,8 +131,20 @@ En esta fotografía se muestran vario de los retos, sin embargo vamos uno por un
 
 #### **Reto 8: Cabeza de un robot**
 
+![image](https://github.com/user-attachments/assets/9c682dc8-2b2e-400b-9ed0-36fbf36cd795)
 
 
 #### **Reto 9: Dibuja un eslabón utilizando guías y ajustes a elementos**
+
+![image](https://github.com/user-attachments/assets/549de142-019a-4d56-9b72-3709e99f86b4)
+
+#### **Reto 10: Eslabón con medida**
+
+![image](https://github.com/user-attachments/assets/45a800b0-2569-418d-939e-b7fa1fbf6253)
+
 #### **Reto 11: Cadena cinemática**
+
+![image](https://github.com/user-attachments/assets/bb63c08d-f6c8-4973-9946-0dbf01113d84)
+
+
 #### **Reto 12: Calcando a Peper**
