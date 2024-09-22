@@ -105,7 +105,15 @@ En esta fotografía se muestran vario de los retos, sin embargo vamos uno por un
 
 
 #### **Reto 6: Dibuja una margarita**
+
+![image](https://github.com/user-attachments/assets/f312a0ab-4922-440d-862a-03dd4644a211)
+
+
 #### **Reto 7: Objetos con curvas**
+
+![image](https://github.com/user-attachments/assets/d1270951-2f10-43e3-b6e2-cd541b90204c)
+
+
 #### **Reto 8: Noche estrellada**
 #### **Reto 9: Teselación del plano**
 #### **Reto 7: Piezas del tetris**
