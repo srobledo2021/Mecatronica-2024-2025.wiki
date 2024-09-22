@@ -77,8 +77,15 @@ El código se encuentra [aquí](https://github.com/srobledo2021/Mecatronica-2024
 
 En la clase de hoy, se han estudiado técnicas para el diseño en Inkscape además de como crear y manipular formas con distintas herramientas del programa.
 
+En esta fotografía se muestran vario de los retos, sin embargo vamos uno por uno:
+
+![20240918_142412](https://github.com/user-attachments/assets/90393ebe-53d6-4e87-85af-91aa63a0349e)
 
 #### **Reto 1: Dibuja un robot con rectángulos**
+
+![image](https://github.com/user-attachments/assets/3dfe96e7-1fba-4132-a7c9-bd3bc6457e3d)
+
+
 #### **Reto 2:Cadena de eslabones rectangulares**
 #### **Reto 4: Objetos con círculos y sus variantes**
 #### **Reto 5: Mosaicos de figuras geométricas**
