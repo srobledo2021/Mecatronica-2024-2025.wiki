@@ -148,3 +148,5 @@ En esta fotografía se muestran vario de los retos, sin embargo vamos uno por un
 
 
 #### **Reto 12: Calcando a Peper**
+
+![image](https://github.com/user-attachments/assets/10b43ed4-8d17-4262-87b5-8df9efd7c25a)
