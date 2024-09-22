@@ -100,6 +100,10 @@ En esta fotografía se muestran vario de los retos, sin embargo vamos uno por un
 
 
 #### **Reto 5: Mosaicos de figuras geométricas**
+
+![image](https://github.com/user-attachments/assets/ac120918-4c36-4b2c-8db2-b441dd484b4e)
+
+
 #### **Reto 6: Dibuja una margarita**
 #### **Reto 7: Objetos con curvas**
 #### **Reto 8: Noche estrellada**
