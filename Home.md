@@ -95,6 +95,10 @@ En esta fotografía se muestran vario de los retos, sin embargo vamos uno por un
 ![image](https://github.com/user-attachments/assets/6a450255-28e4-4581-8ba6-bc9a767fff26)
 
 #### **Reto 4: Objetos con círculos y sus variantes**
+
+![image](https://github.com/user-attachments/assets/fd29f0f8-c1cb-490f-b977-82f794674fa2)
+
+
 #### **Reto 5: Mosaicos de figuras geométricas**
 #### **Reto 6: Dibuja una margarita**
 #### **Reto 7: Objetos con curvas**
