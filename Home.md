@@ -115,9 +115,24 @@ En esta fotografía se muestran vario de los retos, sin embargo vamos uno por un
 
 
 #### **Reto 8: Noche estrellada**
+
+![image](https://github.com/user-attachments/assets/61092b92-e788-4ab5-a00b-b5ebfb3aadb9)
+
+
 #### **Reto 9: Teselación del plano**
+
+![image](https://github.com/user-attachments/assets/c6bd7af7-1087-4546-aa5d-c10a4427d0f9)
+
+
 #### **Reto 7: Piezas del tetris**
+
+![image](https://github.com/user-attachments/assets/f6b620a3-57ce-4348-8e76-b367196880b5)
+
+
 #### **Reto 8: Cabeza de un robot**
+
+
+
 #### **Reto 9: Dibuja un eslabón utilizando guías y ajustes a elementos**
 #### **Reto 11: Cadena cinemática**
 #### **Reto 12: Calcando a Peper**
