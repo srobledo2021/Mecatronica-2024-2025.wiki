@@ -86,4 +86,8 @@ En la clase de hoy, se han estudiado técnicas para el diseño en Inkscape adem�
 #### **Reto 7: Objetos con curvas**
 #### **Reto 8: Noche estrellada**
 #### **Reto 9: Teselación del plano**
-#### **Reto 9: Teselación del plano**
+#### **Reto 7: Piezas del tetris**
+#### **Reto 8: Cabeza de un robot**
+#### **Reto 9: Dibuja un eslabón utilizando guías y ajustes a elementos**
+#### **Reto 11: Cadena cinemática**
+#### **Reto 12: Calcando a Peper**
