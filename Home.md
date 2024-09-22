@@ -71,3 +71,19 @@ Si se abre con un navegador,quedaría de la siguiente manera:
 
 
 El código se encuentra [aquí](https://github.com/srobledo2021/Mecatronica-2024-2025/blob/main/urjclogoExample.svg)
+
+
+## **18/09/24**
+
+En la clase de hoy, se han estudiado técnicas para el diseño en Inkscape además de como crear y manipular formas con distintas herramientas del programa.
+
+
+#### **Reto 1: Dibuja un robot con rectángulos**
+#### **Reto 2:Cadena de eslabones rectangulares**
+#### **Reto 4: Objetos con círculos y sus variantes**
+#### **Reto 5: Mosaicos de figuras geométricas**
+#### **Reto 6: Dibuja una margarita**
+#### **Reto 7: Objetos con curvas**
+#### **Reto 8: Noche estrellada**
+#### **Reto 9: Teselación del plano**
+#### **Reto 9: Teselación del plano**
