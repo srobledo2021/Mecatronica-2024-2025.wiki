@@ -123,6 +123,7 @@ En esta fotografía se muestran vario de los retos, sin embargo vamos uno por un
 
 ![image](https://github.com/user-attachments/assets/c6bd7af7-1087-4546-aa5d-c10a4427d0f9)
 
+## **23/09/24**
 
 #### **Reto 7: Piezas del tetris**
 
