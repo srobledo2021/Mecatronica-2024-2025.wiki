@@ -170,11 +170,23 @@ En la clase de hoy se ha visto la manera de instalar FreeCad, además de diversa
 
 ![image](https://github.com/user-attachments/assets/aa305c60-8083-4e07-a17d-69f82a6b6742)
 
+#### **Reto 4: Portapendrives**
+
+![Captura de pantalla 2024-09-30 183227](https://github.com/user-attachments/assets/fc194ce9-6d5d-4b12-8b51-567e59c69142)
+
+
 #### **Reto 5: Castillo**
 
 ![image](https://github.com/user-attachments/assets/083d479c-f3d9-4fd6-882f-ba2b24deedfe)
 
 
 #### **Reto 6: Anillo osito**
-#### **Reto 7: Anillo de diablillo**
+
+![image](https://github.com/user-attachments/assets/2ae455d2-c68c-40d2-b6d8-892216572a7d)
+
+
 #### **Reto 8: Pieza retro: marcianito del space invaders**
+
+Hemos hecho un sutil cambio por un Creeper de Minecraft! 
+
+![image](https://github.com/user-attachments/assets/83e090d0-3690-461c-9ac6-db407b88cd9e)
