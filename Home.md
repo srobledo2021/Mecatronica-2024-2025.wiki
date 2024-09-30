@@ -151,3 +151,14 @@ En esta fotografía se muestran vario de los retos, sin embargo vamos uno por un
 #### **Reto 12: Calcando a Peper**
 
 ![image](https://github.com/user-attachments/assets/10b43ed4-8d17-4262-87b5-8df9efd7c25a)
+
+## **30/09/24**
+
+#### **Reto 1: Vistas**
+#### **Reto 2: Traslaciones y rotaciones**
+#### **Reto 3: Pieza de mecano**
+#### **Reto 4: Portapendrives**
+#### **Reto 5: Castillo**
+#### **Reto 6: Anillo osito**
+#### **Reto 7: Anillo de diablillo**
+#### **Reto 8: Pieza retro: marcianito del space invaders**
