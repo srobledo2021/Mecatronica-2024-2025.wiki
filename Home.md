@@ -154,6 +154,8 @@ En esta fotografía se muestran vario de los retos, sin embargo vamos uno por un
 
 ## **30/09/24**
 
+En la clase de hoy se ha visto la manera de instalar FreeCad, además de diversas herramientas útiles para trabajar con el programa.
+
 #### **Reto 1: Vistas**
 
 ![image](https://github.com/user-attachments/assets/c0542b1a-43fd-424e-91c4-0b47d67931fe)
@@ -168,9 +170,11 @@ En esta fotografía se muestran vario de los retos, sin embargo vamos uno por un
 
 ![image](https://github.com/user-attachments/assets/aa305c60-8083-4e07-a17d-69f82a6b6742)
 
-
-#### **Reto 4: Portapendrives**
 #### **Reto 5: Castillo**
+
+![image](https://github.com/user-attachments/assets/083d479c-f3d9-4fd6-882f-ba2b24deedfe)
+
+
 #### **Reto 6: Anillo osito**
 #### **Reto 7: Anillo de diablillo**
 #### **Reto 8: Pieza retro: marcianito del space invaders**
