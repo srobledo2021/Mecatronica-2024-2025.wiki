@@ -155,8 +155,20 @@ En esta fotografía se muestran vario de los retos, sin embargo vamos uno por un
 ## **30/09/24**
 
 #### **Reto 1: Vistas**
+
+![image](https://github.com/user-attachments/assets/c0542b1a-43fd-424e-91c4-0b47d67931fe)
+
+
 #### **Reto 2: Traslaciones y rotaciones**
+
+![image](https://github.com/user-attachments/assets/16d6f339-ab21-4565-b833-d99b3b7cb851)
+
+
 #### **Reto 3: Pieza de mecano**
+
+![image](https://github.com/user-attachments/assets/aa305c60-8083-4e07-a17d-69f82a6b6742)
+
+
 #### **Reto 4: Portapendrives**
 #### **Reto 5: Castillo**
 #### **Reto 6: Anillo osito**
