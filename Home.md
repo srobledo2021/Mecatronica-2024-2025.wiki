@@ -195,6 +195,8 @@ Hemos hecho un sutil cambio por un Creeper de Minecraft!
 
 ![imagen](https://github.com/user-attachments/assets/97470844-a573-4912-a9db-4e068f348a97)
 
+![imagen](https://github.com/user-attachments/assets/05ccf200-3c52-4d40-840a-277229605160)
+
 
 #### **Reto 1: Moneda Corazón SVG**
 #### **Reto 2: Cabeza de robot**
