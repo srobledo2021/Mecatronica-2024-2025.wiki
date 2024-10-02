@@ -210,6 +210,11 @@ Hemos hecho un sutil cambio por un Creeper de Minecraft!
 
 
 #### **Reto 3: Pieza de mecano**
+
+![imagen](https://github.com/user-attachments/assets/136f4dbb-3109-47de-bd71-47e0087add73)
+![imagen](https://github.com/user-attachments/assets/b4d17db3-dad9-4e12-a243-85c0f3616bbb)
+
+
 #### **Reto 4: Soporte para móvil**
 #### **Reto 5: Ficha**
 #### **Reto 6: Tope con tornillo y tuerca**
