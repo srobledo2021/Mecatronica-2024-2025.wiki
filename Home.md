@@ -190,3 +190,12 @@ En la clase de hoy se ha visto la manera de instalar FreeCad, además de diversa
 Hemos hecho un sutil cambio por un Creeper de Minecraft! 
 
 ![image](https://github.com/user-attachments/assets/83e090d0-3690-461c-9ac6-db407b88cd9e)
+
+## **02/10/24**
+
+#### **Reto 1: Moneda Corazón SVG**
+#### **Reto 2: Cabeza de robot**
+#### **Reto 3: Pieza de mecano**
+#### **Reto 4: Soporte para móvil**
+#### **Reto 5: Ficha**
+#### **Reto 6: Tope con tornillo y tuerca**
