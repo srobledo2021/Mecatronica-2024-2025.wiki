@@ -206,6 +206,7 @@ Hemos hecho un sutil cambio por un Creeper de Minecraft!
 #### **Reto 2: Cabeza de robot**
 
 ![imagen](https://github.com/user-attachments/assets/b3a8caf1-a3d5-4483-8593-7de7acea39ee)
+![imagen](https://github.com/user-attachments/assets/14f00d64-37c4-4288-bdc8-a26e1d0b64bd)
 
 
 #### **Reto 3: Pieza de mecano**
