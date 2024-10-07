@@ -215,6 +215,7 @@ Hemos hecho un sutil cambio por un Creeper de Minecraft!
 ![imagen](https://github.com/user-attachments/assets/b4d17db3-dad9-4e12-a243-85c0f3616bbb)
 
 
-#### **Reto 4: Soporte para móvil**
 #### **Reto 5: Ficha**
-#### **Reto 6: Tope con tornillo y tuerca**
+
+![imagen](https://github.com/user-attachments/assets/b7f18882-fadc-4592-bdb7-7f89cf3d2323)
+
