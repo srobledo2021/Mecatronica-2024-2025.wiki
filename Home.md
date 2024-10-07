@@ -217,5 +217,7 @@ Hemos hecho un sutil cambio por un Creeper de Minecraft!
 
 #### **Reto 5: Ficha**
 
+![imagen](https://github.com/user-attachments/assets/c2179339-fafb-40ff-87e5-aaef911278ae)
+
 ![imagen](https://github.com/user-attachments/assets/b7f18882-fadc-4592-bdb7-7f89cf3d2323)
 
