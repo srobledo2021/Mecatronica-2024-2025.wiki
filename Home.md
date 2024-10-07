@@ -223,8 +223,10 @@ Hemos hecho un sutil cambio por un Creeper de Minecraft!
 
 ## **07/10/24**
 
+
 ![imagen](https://github.com/user-attachments/assets/3dacc789-b90f-4a28-999e-7c2022ec4852)
 
 ![imagen](https://github.com/user-attachments/assets/1cad3136-6302-4b89-8c25-9c159a6b7359)
 
-![imagen](https://github.com/user-attachments/assets/7877e790-b604-4d76-8af3-04c9977c8722)
+![imagen](https://github.com/user-attachments/assets/721262db-db58-42ca-b560-c2f6f9bd0bc6)
+
