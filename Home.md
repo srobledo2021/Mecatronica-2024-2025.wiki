@@ -233,3 +233,5 @@ En la sesión de hop, se ha aprendido a dibujar planos de piezas con FreeCad.
 ## **09/10/24**
 
 Aprender a crear ensamblajes sencillos con FreeCAD
+
+![imagen](https://github.com/user-attachments/assets/f10c5003-508b-48c6-bcee-d60ef0df47eb)
