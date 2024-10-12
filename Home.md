@@ -247,3 +247,4 @@ Hoy se ha aprendido a crear ensamblajes sencillos con FreeCAD y a crear vistas e
 
 ![imagen](https://github.com/user-attachments/assets/574d13f3-5fc0-4c34-a958-85e3ad1ba3a5)
 ![imagen](https://github.com/user-attachments/assets/2a93b1df-9c6d-4287-acff-912a3632f2e3)
+![imagen](https://github.com/user-attachments/assets/90002af4-f0c8-4c22-a13b-024192ffd09e)
