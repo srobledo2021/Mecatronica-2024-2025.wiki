@@ -222,7 +222,7 @@ Hemos hecho un sutil cambio por un Creeper de Minecraft!
 ![imagen](https://github.com/user-attachments/assets/b7f18882-fadc-4592-bdb7-7f89cf3d2323)
 
 ## **07/10/24**
-En la sesión de hop, se ha aprendido a dibujar planos de piezas con FreeCad.
+En la sesión de hoy, se ha aprendido a dibujar planos de piezas con FreeCad.
 
 ![imagen](https://github.com/user-attachments/assets/3dacc789-b90f-4a28-999e-7c2022ec4852)
 
@@ -232,6 +232,6 @@ En la sesión de hop, se ha aprendido a dibujar planos de piezas con FreeCad.
 
 ## **09/10/24**
 
-Aprender a crear ensamblajes sencillos con FreeCAD
+Hoy se ha aprendido a crear ensamblajes sencillos con FreeCAD y a crear vistas explosionadas
 
 ![imagen](https://github.com/user-attachments/assets/f10c5003-508b-48c6-bcee-d60ef0df47eb)
