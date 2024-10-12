@@ -239,3 +239,5 @@ Hoy se ha aprendido a crear ensamblajes sencillos con FreeCAD y a crear vistas e
 #### **Reto 1: Mueble de Ikea**
 
 ![imagen](https://github.com/user-attachments/assets/73752630-8a45-42fd-8037-311069198980)
+![imagen](https://github.com/user-attachments/assets/4c5ad49d-c646-4a4c-b3ea-4c84e38ce7aa)
+
