@@ -235,3 +235,5 @@ En la sesión de hoy, se ha aprendido a dibujar planos de piezas con FreeCad.
 Hoy se ha aprendido a crear ensamblajes sencillos con FreeCAD y a crear vistas explosionadas
 
 ![imagen](https://github.com/user-attachments/assets/f10c5003-508b-48c6-bcee-d60ef0df47eb)
+
+#### **Reto 1: Mueble de Ikea**
