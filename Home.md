@@ -243,7 +243,7 @@ Hoy se ha aprendido a crear ensamblajes sencillos con FreeCAD y a crear vistas e
 ![imagen](https://github.com/user-attachments/assets/e587faa4-b5a5-460c-be69-1ace09f799d2)
 ![imagen](https://github.com/user-attachments/assets/14208463-253f-4918-bca1-e13ac84afb13)
 
-#### **Reto 2: Brazo**
+#### **Reto 2: Robot manipulador**
 
 ![imagen](https://github.com/user-attachments/assets/574d13f3-5fc0-4c34-a958-85e3ad1ba3a5)
 ![imagen](https://github.com/user-attachments/assets/2a93b1df-9c6d-4287-acff-912a3632f2e3)
