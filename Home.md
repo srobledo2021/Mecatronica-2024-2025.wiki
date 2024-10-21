@@ -250,6 +250,11 @@ Hoy se ha aprendido a crear ensamblajes sencillos con FreeCAD y a crear vistas e
 ![imagen](https://github.com/user-attachments/assets/90002af4-f0c8-4c22-a13b-024192ffd09e)
 
 ## **19/10/24**
-Hoy se ha aprendido a crear pinzas, inmplementar sus respectivos movimientos y crear engranajes funcionales:
+Hoy se ha aprendido a crear engranajes funcionales:
 
 ![imagen](https://github.com/user-attachments/assets/a03f1af8-8eac-4659-9e1c-868081b13892)
+
+## **21/10/24**
+Hoy se ha aprendido a crear pinzas simétricas, inmplementar sus respectivos movimientos:
+
+![imagen](https://github.com/user-attachments/assets/b5169152-04e1-4c9a-bb6b-72adeb643aa3)
