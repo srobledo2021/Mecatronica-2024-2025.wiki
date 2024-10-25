@@ -258,3 +258,8 @@ Hoy se ha aprendido a crear engranajes funcionales:
 Hoy se ha aprendido a crear pinzas simétricas, inmplementar sus respectivos movimientos:
 
 ![imagen](https://github.com/user-attachments/assets/b5169152-04e1-4c9a-bb6b-72adeb643aa3)
+
+
+## **23/10/24**
+
+En la clase de hoy se han introducido las PCBs: Placas de circuito impreso. Además de aprender a dibujar el boceto del esquemático del LED y cómo seleccionarlo.
