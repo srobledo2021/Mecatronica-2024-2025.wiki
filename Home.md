@@ -263,3 +263,10 @@ Hoy se ha aprendido a crear pinzas simétricas, inmplementar sus respectivos mov
 ## **23/10/24**
 
 En la clase de hoy se han introducido las PCBs: Placas de circuito impreso. Además de aprender a dibujar el boceto del esquemático del LED y cómo seleccionarlo.
+
+## **28/10/24**
+En la clase de hoy se ha aprendido lo más básico de diseño de PCBs en KiCad
+
+![imagen](https://github.com/user-attachments/assets/5fe837e0-0286-4385-be44-fc7850dc5555)
+![imagen](https://github.com/user-attachments/assets/c4e0151f-8ef1-4b9a-9933-785ad2203165)
+![imagen](https://github.com/user-attachments/assets/137653cc-0e6f-4e59-bdbf-cd8b5c166e7c)
