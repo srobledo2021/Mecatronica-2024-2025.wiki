@@ -273,7 +273,8 @@ En la clase de hoy se ha aprendido lo más básico de diseño de PCBs en KiCad
 
 ## **30/10/24**
 
-En la clase del día 30 se ha utilizado IceStudio para probar funcionalidades de la placa Alhambra II.
+En la clase del día 30 se ha utilizado IceStudio para probar funcionalidades de la placa Alhambra II. 
+Estas pruebas se han realizado junto a [jlozano2021](https://github.com/jlozanot2021)
 ![IMG-20241030-WA0020](https://github.com/user-attachments/assets/c6889861-0912-4197-977a-c9870115bc00)
 
 ![IMG-20241030-WA0021](https://github.com/user-attachments/assets/87295a9f-c250-4449-a3ff-20fa31ae380c)
