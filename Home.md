@@ -270,3 +270,20 @@ En la clase de hoy se ha aprendido lo más básico de diseño de PCBs en KiCad
 ![imagen](https://github.com/user-attachments/assets/5fe837e0-0286-4385-be44-fc7850dc5555)
 ![imagen](https://github.com/user-attachments/assets/c4e0151f-8ef1-4b9a-9933-785ad2203165)
 ![imagen](https://github.com/user-attachments/assets/137653cc-0e6f-4e59-bdbf-cd8b5c166e7c)
+
+## **30/10/24**
+
+En la clase del día 30 se ha utilizado IceStudio para probar funcionalidades de la placa Akhambra II.
+![IMG-20241030-WA0020](https://github.com/user-attachments/assets/c6889861-0912-4197-977a-c9870115bc00)
+
+![IMG-20241030-WA0021](https://github.com/user-attachments/assets/87295a9f-c250-4449-a3ff-20fa31ae380c)
+![IMG-20241030-WA0022](https://github.com/user-attachments/assets/fcb7a76b-994d-4a7b-94c3-bad66e0c54bc)
+
+https://github.com/user-attachments/assets/22d419e9-1383-40f2-9a9f-9cb35d9e9de4
+
+
+https://github.com/user-attachments/assets/204cf9aa-35f8-4a94-96b0-8deedf531b17
+
+
+https://github.com/user-attachments/assets/83667fbd-b0af-4927-a2b3-d8ee90d283de
+
