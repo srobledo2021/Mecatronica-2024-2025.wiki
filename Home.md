@@ -327,7 +327,7 @@ https://github.com/user-attachments/assets/0f175483-6c1f-4a03-b63b-0f53dbbc4298
 
 https://github.com/user-attachments/assets/0f962226-af60-488d-8cc0-972f840984b5
 
-### LED encendido con un rate
+### LED encendido con pulsos a cierta frecuencia
 
 
 https://github.com/user-attachments/assets/0e1c01c0-4641-4dad-af93-890650319416
@@ -339,8 +339,9 @@ Estas pruebas se han realizado junto a [jlozano2021](https://github.com/jlozanot
 
 ### Movimiento adelante/atrás con teclas y Pixel Gravedad
 
-https://github.com/user-attachments/assets/d08c0cd3-ec09-484e-8c97-927361a6c77d
 
 https://github.com/user-attachments/assets/452e7c59-0a20-4908-9ec0-4a06faa63090
 
+
+https://github.com/user-attachments/assets/d93dea4e-46fb-4c8e-af00-4fa81b72af2a
 
