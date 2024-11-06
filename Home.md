@@ -288,7 +288,7 @@ https://github.com/user-attachments/assets/204cf9aa-35f8-4a94-96b0-8deedf531b17
 
 https://github.com/user-attachments/assets/83667fbd-b0af-4927-a2b3-d8ee90d283de
 
-## **'04/11/24**
+## **04/11/24**
 En la clase de hoy hemos profundizado el conocimiento en IceStudio. Se ha aprendido a mostrar varios leds, números en binario, cómo utilizar el pulsador, puertas lógicas sencillas y multiplexor, buses. También se usan pulson para animaciones de leds.
 Estas pruebas se han realizado junto a [jlozano2021](https://github.com/jlozanot2021)
 
@@ -334,7 +334,7 @@ https://github.com/user-attachments/assets/0e1c01c0-4641-4dad-af93-890650319416
 
 
 
-## **'06/11/24**
+## **06/11/24**
 Estas pruebas se han realizado junto a [jlozano2021](https://github.com/jlozanot2021)
 
 ### Movimiento adelante/atrás con teclas y Pixel Gravedad
