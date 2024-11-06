@@ -288,3 +288,59 @@ https://github.com/user-attachments/assets/204cf9aa-35f8-4a94-96b0-8deedf531b17
 
 https://github.com/user-attachments/assets/83667fbd-b0af-4927-a2b3-d8ee90d283de
 
+## **'04/11/24**
+En la clase de hoy hemos profundizado el conocimiento en IceStudio. Se ha aprendido a mostrar varios leds, números en binario, cómo utilizar el pulsador, puertas lógicas sencillas y multiplexor, buses. También se usan pulson para animaciones de leds.
+Estas pruebas se han realizado junto a [jlozano2021](https://github.com/jlozanot2021)
+
+### Encendido de LED:
+![IMG-20241104-WA0036](https://github.com/user-attachments/assets/9df0dec9-786a-4935-b48b-6f85ce000bb2)
+![IMG-20241104-WA0038](https://github.com/user-attachments/assets/72c6d1ba-463c-4948-8832-6a5ca0498083)
+![IMG-20241104-WA0040](https://github.com/user-attachments/assets/4d963f78-69b0-4f6f-920c-4079395eba30)
+
+### Pulsador
+
+https://github.com/user-attachments/assets/4679b3e2-141f-47b1-aa96-2dfd145a3f8d
+
+### Pulsador con puerta logica NOT
+
+https://github.com/user-attachments/assets/67de67bd-b619-4e83-a493-f0944d8944f1
+
+https://github.com/user-attachments/assets/ab75b978-9ffc-4c61-82bd-e33b2e15f5cf
+
+### BUSes
+
+https://github.com/user-attachments/assets/0f175483-6c1f-4a03-b63b-0f53dbbc4298
+
+### Hexadecimal
+
+![IMG-20241104-WA0043](https://github.com/user-attachments/assets/748a065b-2e26-4d05-ad05-87f573fd54ef)
+
+### Join
+
+![IMG-20241104-WA0044](https://github.com/user-attachments/assets/fc51152f-c00d-4375-a056-eeaac730e991)
+
+### LED por número
+
+![IMG-20241104-WA0046](https://github.com/user-attachments/assets/22d82a84-9d63-40b5-aee1-6fec2fbc15c9)
+
+### LED por pulsador
+
+https://github.com/user-attachments/assets/0f962226-af60-488d-8cc0-972f840984b5
+
+### LED encendido con un rate
+
+
+https://github.com/user-attachments/assets/0e1c01c0-4641-4dad-af93-890650319416
+
+
+
+## **'06/11/24**
+Estas pruebas se han realizado junto a [jlozano2021](https://github.com/jlozanot2021)
+
+### Movimiento adelante/atrás con teclas y Pixel Gravedad
+
+https://github.com/user-attachments/assets/d08c0cd3-ec09-484e-8c97-927361a6c77d
+
+https://github.com/user-attachments/assets/452e7c59-0a20-4908-9ec0-4a06faa63090
+
+
