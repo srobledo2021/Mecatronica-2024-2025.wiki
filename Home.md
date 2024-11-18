@@ -364,3 +364,5 @@ Si se emplean cuaterniones, no hacen falta matrice, por lo que no hay problemas 
 Un cuerpo por estar sumergido en el agua, al tener mayor viscosidad dinámica, le cuesta moverse más y tiene una masa añadida.
 
 Centro de flotacion por encima de centro de masa porque sino el sistema intenta girarse.
+
+Debido al sistema NED, el eje es hacia abajo y por ello la g es positiva.
