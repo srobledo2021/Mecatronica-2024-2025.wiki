@@ -350,12 +350,17 @@ https://github.com/user-attachments/assets/d93dea4e-46fb-4c8e-af00-4fa81b72af2a
 Apuntes de clase:
 
 Se utiliza un algoritmo de pendulo invertido para robots bípedos.
+
 Un ejemplo de mecatrónica puede ser brazos robóticos que realizan tareas como la de pick and place.
+
 Ante un problema de hambruna, se crean robots que cosechen bajo el mar para conseguir alimentos.
 
 Para la nomenclatura, se utiliza el sistema NED: x delante, y a la derecha, z abajo.
+
 Para el control de robots móviles con mas de 3DOF, existe un proceso matemático para la relación del cuerpo y ejes.
+
 Si se emplean cuaterniones, no hacen falta matrice, por lo que no hay problemas de singularidad.
 
 Un cuerpo por estar sumergido en el agua, al tener mayor viscosidad dinámica, le cuesta moverse más y tiene una masa añadida.
+
 Centro de flotacion por encima de centro de masa porque sino el sistema intenta girarse.
