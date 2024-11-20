@@ -366,3 +366,9 @@ Un cuerpo por estar sumergido en el agua, al tener mayor viscosidad dinámica, l
 Centro de flotacion por encima de centro de masa porque sino el sistema intenta girarse.
 
 Debido al sistema NED, el eje es hacia abajo y por ello la g es positiva.
+
+## **20/11/24**
+Mecanica 
+
+Hidroscopia: dentro de las moleculas del material, hay particulas de agua y por ello se altera el volumen.
+PLA no es hidroscópico.Es frágil.
