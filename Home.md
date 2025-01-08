@@ -274,7 +274,7 @@ En la clase de hoy se ha aprendido lo más básico de diseño de PCBs en KiCad
 ## **30/10/24**
 
 En la clase del día 30 se ha utilizado IceStudio para probar funcionalidades de la placa Alhambra II. 
-Estas pruebas se han realizado junto a [jlozano2021](https://github.com/jlozanot2021)
+Estas pruebas se han realizado junto a [jlozano2021](https://github.com/jlozanot2021) y [cescarcena2021](https://github.com/cescarcena2021)
 ![IMG-20241030-WA0020](https://github.com/user-attachments/assets/c6889861-0912-4197-977a-c9870115bc00)
 
 ![IMG-20241030-WA0021](https://github.com/user-attachments/assets/87295a9f-c250-4449-a3ff-20fa31ae380c)
@@ -290,7 +290,7 @@ https://github.com/user-attachments/assets/83667fbd-b0af-4927-a2b3-d8ee90d283de
 
 ## **04/11/24**
 En la clase de hoy hemos profundizado el conocimiento en IceStudio. Se ha aprendido a mostrar varios leds, números en binario, cómo utilizar el pulsador, puertas lógicas sencillas y multiplexor, buses. También se usan pulson para animaciones de leds.
-Estas pruebas se han realizado junto a [jlozano2021](https://github.com/jlozanot2021)
+Estas pruebas se han realizado junto a [jlozano2021](https://github.com/jlozanot2021) y [cescarcena2021](https://github.com/cescarcena2021)
 
 ### Encendido de LED:
 ![IMG-20241104-WA0036](https://github.com/user-attachments/assets/9df0dec9-786a-4935-b48b-6f85ce000bb2)
